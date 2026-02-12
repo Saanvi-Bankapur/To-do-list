@@ -91,3 +91,20 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    const signOutBtn = document.getElementById("signout-btn");
+
+    if (signOutBtn) {
+        signOutBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            // Remove logged in user
+            localStorage.removeItem("currentUser");
+
+            // Redirect to landing page
+            window.location.href = "../index.html";
+        });
+    }
+});
+
