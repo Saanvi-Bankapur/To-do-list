@@ -1,0 +1,56 @@
+/* ================= ACCOUNT BUTTON ================= */
+
+.account-dropdown {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    z-index: 100;
+}
+
+.account-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(6px);
+    transition: 0.2s ease;
+}
+
+.account-avatar:hover {
+    background: #447b6a;
+    border-color: #447b6a;
+}
+
+/* ================= DROPDOWN ================= */
+
+.account-menu {
+    display: none;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    width: 230px;
+    background: linear-gradient(180deg, rgba(25,45,40,0.95), rgba(12,25,22,0.95));
+    border: 1px solid rgba(198,235,220,0.28);
+    border-radius: 12px;
+    padding: 14px;
+    z-index: 200;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.account-menu p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #dff7ee;
+}
+
+.account-dropdown.open .account-menu {
+    display: block;
+}

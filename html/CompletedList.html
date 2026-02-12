@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/CompletedList.css">
+    <link rel="stylesheet" href="../css/account-dropdown.css">
+</head>
+<body>
+    <div id="picnav">
+        <div class="account-dropdown">
+            <button id="account-toggle" class="account-avatar">
+                <span id="account-initial">U</span>
+            </button>
+
+            <div class="account-menu">
+                <p><strong id="account-username"></strong></p>
+                <p id="account-email"></p>
+                <p>Completed Lists: <span id="completed-count">0</span></p>
+                <p>Ongoing Lists: <span id="ongoing-count">0</span></p>
+            </div>
+        </div>
+        <div id="nav">
+            <ul>
+                <li><a href="/html/home.html">HOME</a></li>
+                <li class="nav-dropdown">
+                    <button type="button" id="other-list-toggle" class="nav-link-btn">All Lists</button>
+                    <ul id="other-list-menu" class="dropdown-menu"></ul>
+                </li>
+                <li class="nav-dropdown">
+                    <button type="button" id="ongoing-list-toggle" class="nav-link-btn">
+                        Ongoing Lists
+                    </button>
+                    <ul id="ongoing-list-menu" class="dropdown-menu"></ul>
+                </li>
+                <li><a href="/html/NewList.html">New List</a></li>
+                <li><a href="/html/CompletedList.html">Completed Lists</a></li>
+            </ul>
+        </div>
+        <a href="/html/signin_page.html" id="signout-btn" class="btn">Sign Out</a>
+        <div class="header-content">
+            <h1>Boost Your Productivity</h1>
+            <p>
+                Designed to help you focus on what matters most, this to-do list lets you manage tasks efficiently,
+                reduce distractions, and make consistent progress every day.
+            </p>
+        </div>
+    </div>
+<section id="completed-lists-container" class="completed-container"></section>
+    <script src="../js/nav-dropdown.js"></script>
+    <script src="../js/CompletedList.js"></script>
+    <script src="../js/account-dropdown.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: serif;
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================= HERO SECTION ================= */
+
+#hero {
+    position: relative;
+    height: 100vh;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.85)
+        ),
+        url("../images/headerimg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #f2f2f2;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #d6d6d6;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #447b6a;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #356457;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    color: white;
+}
+
+.secondary-btn:hover {
+    background-color: rgba(68, 123, 106, 0.5);
+    border-color: #447b6a;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}

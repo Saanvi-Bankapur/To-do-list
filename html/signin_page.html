@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/signin.css">
+</head>
+<body>
+    <div>
+        <h2 id="signin-title">Sign-in</h2>
+        <form onsubmit="return checkSignin()">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <input type="submit" value="Sign In">
+        </form>
+        <h4 class="signin-footer">Don't have an account? <a href="../html/sign_up_page.html" class="signin-link">Sign Up</a></h4>
+    </div>
+    <script src="../js/signin.js"></script>
+</body>
+</html>
+
